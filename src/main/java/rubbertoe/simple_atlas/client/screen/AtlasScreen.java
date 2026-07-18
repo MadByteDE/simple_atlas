@@ -651,7 +651,9 @@ public class AtlasScreen extends Screen {
 
     private boolean canUseTeleportCommand() {
         Minecraft minecraft = Minecraft.getInstance();
-        return minecraft.player != null && minecraft.player.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER);
+        return SimpleAtlasConfigManager.isTeleportEnabled()
+                && minecraft.player != null
+                && minecraft.player.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER);
     }
 
     private int getWaypointContextMenuRowCount() {

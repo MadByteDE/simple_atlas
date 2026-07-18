@@ -9,15 +9,18 @@ public final class SimpleAtlasConfig {
     public static final int MAX_WAYPOINT_COUNT = 256;
     public static final int DEFAULT_MAX_WAYPOINT_COUNT = 256;
     public static final boolean DEFAULT_BANNER_WAYPOINTS_ONLY = false;
+    public static final boolean DEFAULT_TELEPORT_ENABLED = true;
 
     public static final double MIN_ICON_SIZE = 0.5;
     public static final double MAX_ICON_SIZE = 2.0;
     public static final double DEFAULT_WAYPOINT_ICON_SIZE = 1.0;
     public static final double DEFAULT_PLAYER_ICON_SIZE = 1.0;
 
+
     public int maxAtlasMapCount = DEFAULT_MAX_ATLAS_MAP_COUNT;
     public int maxWaypoints = DEFAULT_MAX_WAYPOINT_COUNT;
     public boolean bannerWaypointsOnly = DEFAULT_BANNER_WAYPOINTS_ONLY;
+    public boolean teleportEnabled = DEFAULT_TELEPORT_ENABLED;
     public double waypointIconSize = DEFAULT_WAYPOINT_ICON_SIZE;
     public double playerIconSize = DEFAULT_PLAYER_ICON_SIZE;
 

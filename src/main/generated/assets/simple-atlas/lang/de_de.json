@@ -19,6 +19,8 @@
   "config.simple_atlas.max_waypoints": "Max. Wegpunkte pro Atlas",
   "config.simple_atlas.max_waypoints.tooltip": "Maximale Anzahl von Wegpunkten, die einem Atlas hinzugefügt werden können",
   "config.simple_atlas.player_icon_size": "Größe des Spieler-Symbols",
+  "config.simple_atlas.teleport_enabled": "Teleportieren aktivieren",
+  "config.simple_atlas.teleport_enabled.tooltip": "Wenn aktiviert, können Spieler mit Operatorrechten zu Wegpunkten und Kartenpositionen teleportieren",
   "config.simple_atlas.player_icon_size.tooltip": "Skalierungsfaktor für den Spieler-Anzeiger (0,5 bis 2,0)",
   "config.simple_atlas.title": "Einfache Atlas-Konfiguration",
   "config.simple_atlas.waypoint_icon_size": "Größe des Wegpunkt-Symbols",

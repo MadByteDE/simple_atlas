@@ -52,6 +52,15 @@ public final class SimpleAtlasConfigScreen {
 
         generalCategory.addEntry(
                 entryBuilder
+                        .startBooleanToggle(Component.translatable("config.simple_atlas.teleport_enabled"), config.teleportEnabled)
+                        .setTooltip(Component.translatable("config.simple_atlas.teleport_enabled.tooltip"))
+                        .setDefaultValue(SimpleAtlasConfig.DEFAULT_TELEPORT_ENABLED)
+                        .setSaveConsumer(value -> config.teleportEnabled = value)
+                        .build()
+        );
+
+        generalCategory.addEntry(
+                entryBuilder
                         .startDoubleField(Component.translatable("config.simple_atlas.waypoint_icon_size"), config.waypointIconSize)
                         .setTooltip(Component.translatable("config.simple_atlas.waypoint_icon_size.tooltip"))
                         .setMin(SimpleAtlasConfig.MIN_ICON_SIZE)
