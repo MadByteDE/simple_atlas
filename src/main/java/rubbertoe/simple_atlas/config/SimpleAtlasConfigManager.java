@@ -35,16 +35,16 @@ public final class SimpleAtlasConfigManager {
         return config.bannerWaypointsOnly;
     }
 
+    public static boolean isTeleportEnabled() {
+        return config.teleportEnabled;
+    }
+    
     public static double getWaypointIconSize() {
         return config.waypointIconSize;
     }
 
     public static double getPlayerIconSize() {
         return config.playerIconSize;
-    }
-
-    public static boolean isTeleportEnabled() {
-        return config.teleportEnabled;
     }
 
     public static void load() {
